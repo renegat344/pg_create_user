@@ -1,0 +1,24 @@
+{
+  "ssh": {
+    "user": "user@test.ru",
+    "password": "***",
+    "db_user": "postgres"
+  },
+  "api": {
+    "base_url": "https://test.ru",
+    "headers": {
+      "Accept": "application/json"
+    },
+    "verify": "/cygdrive/c/dev/dev/create_user/cert_bundle.pem",
+    "cookie_file": "session"
+  },
+   "mail": {
+     "smtp_host": "smtp.mail.ru",
+     "smtp_port": 465,
+     "use_ssl": true,
+     "smtp_user": "your_mail@mail.ru",
+     "smtp_password": "***",
+     "from_email": "your_mail@mail.ru",
+     "computer_name": "your_computer_name"
+  }
+}
